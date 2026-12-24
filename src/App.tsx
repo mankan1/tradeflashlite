@@ -426,6 +426,15 @@ export default function App() {
       {/* Header */}
       <div className="p-4 border-b flex items-center gap-3">
         <div className="text-xl font-bold">TradeFlash Lite</div>
+        <a
+          href="https://winstockoptions.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-xs text-blue-600 hover:text-blue-800 font-medium ml-2"
+          title="TraderValue — EdgeOS stock signals, options strategies, SCTR scanner"
+        >
+          TraderValue signals ↗
+        </a>
         <div className="text-sm px-2 py-1 rounded bg-gray-100">
           WS:{" "}
           <span
@@ -703,6 +712,39 @@ export default function App() {
             </div>
           </section>
         </div>
+      </div>
+
+      {/* Footer */}
+      <div className="border-t mt-4 py-3 px-4 flex items-center gap-4 text-xs text-gray-500 flex-wrap">
+        <span>TradeFlash Lite · tradeflash.pro</span>
+        <span className="text-gray-300">·</span>
+        <a
+          href="https://winstockoptions.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-600 hover:text-blue-800 font-medium"
+        >
+          TraderValue EdgeOS signals ↗
+        </a>
+        <span className="text-gray-300">·</span>
+        <a
+          href="https://winstockoptions.com/options-strategy/long-call"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-600 hover:text-blue-800 font-medium"
+        >
+          Options strategies ↗
+        </a>
+        <span className="text-gray-300">·</span>
+        <a
+          href="https://winstockoptions.com/sctr"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-600 hover:text-blue-800 font-medium"
+        >
+          SCTR scanner ↗
+        </a>
+        <span className="ml-auto text-gray-400">Not financial advice.</span>
       </div>
     </>
   );
