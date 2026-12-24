@@ -1,3 +1,20 @@
+# TradeFlash Lite (tradeflash.pro)
+
+**Live site:** https://tradeflash.pro  
+**Platform:** Vercel  
+**Vercel project:** manoj-kandlikars-projects/tradeflash (tradeflashlite)
+
+## What it is
+Real-time trade alerts & signals web app. Vite + React + TypeScript. Shows live equity and options flow data via WebSocket backend.
+
+## Key file
+- `src/App.tsx` — main app; header link + footer backlinks to winstockoptions.com
+
+## Backlinks
+Header nav + footer `<a>` tags linking to [winstockoptions.com](https://winstockoptions.com).
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
