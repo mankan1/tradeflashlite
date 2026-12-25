@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "postbuild": "node -e \"fetch('https://api.indexnow.org/indexnow?url=https://tradeflash.pro&key=9db753f90f7b4cd297a0c29975511fb1&keyLocation=https://tradeflash.pro/9db753f90f7b4cd297a0c29975511fb1.txt').then(r=>console.log('IndexNow:',r.status)).catch(()=>{})\"",
     "lint": "eslint .",
     "preview": "vite preview"
   },
